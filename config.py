@@ -1,0 +1,43 @@
+import pygame
+
+# Screen dimensions
+SCREEN_WIDTH = 800
+SCREEN_HEIGHT = 800
+FPS = 60
+
+# Colors
+WHITE = (255, 255, 255)
+BLACK = (0, 0, 0)
+GRAY = (100, 100, 100)
+GREEN = (0, 255, 0)
+RED = (255, 0, 0)
+YELLOW = (255, 255, 0)
+BLUE = (0, 0, 255)
+GRASS_GREEN = (34, 139, 34) # Forest Green
+MAGENTA = (255, 0, 255)
+ORANGE = (255, 165, 0)
+
+# Road dimensions
+ROAD_WIDTH = 100
+LANE_WIDTH = ROAD_WIDTH // 2
+MARKING_WIDTH = 5
+MARKING_LENGTH = 20
+
+# Intersection
+CENTER_X = SCREEN_WIDTH // 2
+CENTER_Y = SCREEN_HEIGHT // 2
+
+# Traffic Light Timings (in seconds)
+GREEN_DURATION = 5  # Shortened for testing
+YELLOW_DURATION = 2
+ALL_RED_DURATION = 1
+PEDESTRIAN_GREEN_DURATION = 5
+
+# Vehicle settings
+VEHICLE_WIDTH = 30
+VEHICLE_HEIGHT = 50
+VEHICLE_SPEED = 2
+
+# Pedestrian settings
+PEDESTRIAN_RADIUS = 10
+PEDESTRIAN_SPEED = 1
